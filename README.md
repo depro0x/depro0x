@@ -14,7 +14,7 @@
 
 ## ⚙️ Tech Stack & Tools
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,bash,linux,docker,git,vscode,burpsuite,html,js" />
+  <img src="https://skillicons.dev/icons?i=python,bash,linux,docker,git,vscode,html,js" />
 </p>
 
 **Tools I Use Often (focused):**  
